@@ -1,55 +1,49 @@
-# Sales Performance Dashboard – Power BI
+# Task 1 – Sales Performance Dashboard
 
-## Project Overview
-This project analyzes the Sample Superstore sales dataset using Microsoft Excel and Power BI. The dashboard helps understand sales performance, profitability, product performance, customer segments, and regional trends.
+# Project Overview
+This project analyzes sales data to understand business performance, profitability, product sales, and regional trends through an interactive Power BI dashboard.
 
-## Tools Used
-- Microsoft Excel – Data cleaning and preparation
-- Microsoft Power BI – Data modeling, DAX measures, and dashboard development
+# Tools Used
+- Microsoft Excel
+- Power BI
+- DAX
 
-## Data Cleaning
-- Converted the raw CSV data into an Excel table.
-- Checked for missing values and duplicate records.
-- Corrected Order Date and Ship Date formats.
-- Checked column data types.
-- Preserved negative profit records for business analysis.
-- Imported the cleaned dataset into Power BI.
+# Dataset
+Sample Superstore Dataset (Kaggle).
 
-## Key Performance Indicators (KPIs)
+# Dashboard KPIs
 - Total Sales
 - Total Profit
 - Total Orders
 - Total Quantity
 - Profit Margin
 
-## Dashboard Features
+# Dashboard Features
 - Monthly Sales Trend
 - Sales by Category
-- Top 10 Products by Sales
+- Top 10 Products
 - Profit by Region
 - Sales by Segment
-- Interactive filters for Order Date, Region, Category, and Segment
+- Interactive Order Date, Region, Category, and Segment slicers
 
-## Key Business Insights
-1. Total sales are approximately $2.30 million.
-2. Total profit is approximately $286,000.
-3. Technology is the highest-selling product category, with approximately $836,200 in sales.
-4. The Consumer segment contributes the highest sales, approximately $1.16 million.
-5. The West region generates the highest profit, approximately $108,000.
+# Key Insights
+- Technology generated the highest sales among the three product categories.
+- The Consumer segment contributed the largest share of sales.
+- The West region generated the highest profit.
+- The dashboard provides a clear view of sales and profitability trends from 2014 to 2017.
 
-## Project Files
-- `Superstore_Cleaned.xlsx` – Cleaned dataset
-- `CodSoft_Task_1_Sales_Dashboard.pbix` – Power BI dashboard
-- `Dashboard_Screenshot.png` – Dashboard preview
+# Data Cleaning
+- Removed duplicate records.
+- Checked and corrected data types.
+- Formatted date columns.
+- Prepared the dataset for Power BI analysis.
 
-## Learning Outcomes
-- Data cleaning using Excel
-- Data visualization using Power BI
-- Creating DAX measures
-- Building interactive dashboards
-- Identifying business insights from sales data
+# Key Learning Outcomes
+- Excel data cleaning
+- Power BI dashboard development
+- DAX calculations
+- Data visualization
+- Business and sales analysis
 
-## Author
-Vedant lalmunde BTech Data Science Student | Aspiring Data Analyst
-
-**Internship:** CodSoft Power BI Internship
+# Internship
+CodSoft Power BI Internship
