@@ -1,34 +1,27 @@
-# CodSoft Power BI Internship – Task 3
-## Financial Health Analysis Dashboard
+# CodSoft Task 3 – Financial Health Analysis Dashboard
 
-## 📌 Project Overview
-This project focuses on analyzing financial performance using Microsoft Power BI. The dashboard provides insights into sales, profit, profit margin, cost of goods sold (COGS), discounts, and units sold.
+## Project Overview
 
-The objective is to create an interactive Financial Health Analysis Dashboard that helps understand business performance across different countries, products, and customer segments.
+The Financial Health Analysis Dashboard is a Power BI project developed to analyze business financial performance using the Financial Sample dataset.
 
-## 🎯 Project Objectives
-- Analyze total sales and total profit.
-- Understand profit margin and financial performance.
-- Compare sales across different countries.
-- Analyze product-wise profitability.
-- Understand sales contribution by business segment.
-- Track monthly sales trends.
-- Compare gross sales, discounts, and net sales.
+The dashboard provides insights into sales, profit, costs, discounts, and financial performance across different countries, products, and business segments.
 
-## 🛠️ Tools & Technologies Used
-- **Microsoft Excel** – Data cleaning and preparation.
-- **Microsoft Power BI** – Dashboard creation and visualization.
-- **Power Query Editor** – Data transformation and data type correction.
-- **DAX** – Creating calculated measures.
+## Tools Used
 
-## 📂 Dataset Information
-**Dataset:** Microsoft Financial Sample Dataset
+- Microsoft Excel
+- Power BI
+- Power Query
+- DAX
 
-The dataset contains financial information such as:
+## Dataset
+
+Microsoft Financial Sample Dataset.
+
+The dataset contains financial information, including:
+
 - Segment
 - Country
 - Product
-- Discount Band
 - Units Sold
 - Manufacturing Price
 - Sale Price
@@ -38,22 +31,19 @@ The dataset contains financial information such as:
 - COGS
 - Profit
 - Date
-- Month Number
-- Month Name
-- Year
 
-## 🧹 Data Cleaning & Preparation
-The following steps were performed:
-- Checked and corrected column data types.
-- Replaced "No Discount" text values in the Discounts column with 0.
-- Converted financial columns into Decimal Number.
-- Converted Units Sold, Month Number, and Year into Whole Number.
-- Converted Date into Date format.
-- Prepared the cleaned dataset for Power BI.
+## Data Cleaning
 
-### 📊 Dashboard Features
+- Imported the Financial Sample dataset into Excel.
+- Checked missing and inconsistent values.
+- Replaced blank Discount Band values with "No Discount".
+- Handled errors in the Discount column.
+- Corrected column data types.
+- Imported the cleaned dataset into Power BI.
+- Created DAX measures for financial KPIs.
 
-**1. KPI Cards**
+## Key Performance Indicators (KPIs)
+
 - Total Sales
 - Total Profit
 - Profit Margin %
@@ -61,42 +51,36 @@ The following steps were performed:
 - Total Discounts
 - Total Units Sold
 
-**2. Charts & Visualizations**
-- Sales by Country – Clustered Bar Chart.
-- Profit by Product – Clustered Column Chart.
-- Sales by Segment – Donut Chart.
-- Monthly Sales Trend – Line Chart.
-- Gross Sales vs Discounts vs Sales – Clustered Column Chart.
+## Dashboard Visualizations
 
-**3. Interactive Slicers**
+- Sales by Country
+- Profit by Product
+- Sales by Segment
+- Monthly Sales Trend
+- Gross Sales vs Discounts vs Sales
+
+## Interactive Slicers
+
 - Year
 - Country
 - Segment
 - Product
 
-## 📐 DAX Measures Created
-- Total Sales
-- Total Profit
-- Total COGS
-- Total Discounts
-- Total Units Sold
-- Profit Margin %
-- Total Gross Sales
+## Key Insights
 
-## 💡 Key Learning Outcomes
-- Learned financial data analysis using Power BI.
-- Practiced data cleaning and transformation using Power Query.
-- Created DAX measures for financial calculations.
-- Developed interactive KPI cards and charts.
-- Used slicers to filter and analyze financial data.
-- Improved dashboard design and visualization skills.
+- The dashboard helps identify sales performance across different countries.
+- Product-wise profit analysis helps compare product profitability.
+- Segment-wise sales analysis provides insights into business segments.
+- Monthly sales trends help understand changes in business performance.
+- Profit Margin % helps evaluate overall profitability.
 
-## 📁 Project Files
-- `CodSoft_Task_3_Financial_Health_Dashboard.pbix` – Power BI dashboard file.
-- `Financial_Health_Cleaned.xlsx` – Cleaned Excel dataset.
-- `Financial Health Dashboard.png` – Dashboard screenshot.
-- `README.md` – Project documentation.
+## Project Files
 
----
+- Power BI Dashboard (.pbix)
+- Dashboard Screenshot (.png)
+- README.md
+- Financial Health Cleaned  (.xlsx), where file size permits.
 
-⭐ If you find this project useful, feel free to explore the dashboard and its visualizations.
+## Conclusion
+
+This project demonstrates how Power BI can be used to analyze financial data and evaluate business performance. It provides useful insights into sales, profit, costs, and discounts through interactive visualizations and KPIs.
