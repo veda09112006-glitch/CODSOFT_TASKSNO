@@ -66,7 +66,7 @@ These slicers allow users to explore employee data based on different categories
 - Power BI Dashboard (.pbix)
 - Dashboard Screenshot (.png)
 - README.md
-- Dataset (if file size permits)
+- Employee Performance IBM analytics dataset cleaned
 
 # Conclusion
 This project helped me improve my skills in Power BI, Power Query, data cleaning, DAX calculations, and dashboard development. It provides a clear overview of employee performance-related and HR analytics metrics.
